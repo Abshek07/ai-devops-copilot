@@ -5,10 +5,10 @@ from dotenv import load_dotenv
 import os
 
 load_dotenv()
-print("API KEY =", os.getenv("AIzaSyCetjcyIX_jJ86BXGYNLrgSC_qx2fxm9Eo"))
+print("API KEY =", os.getenv("AIzaSyD92s4KB-rfbTI76OnJv1aop7KQVA7u_vg"))
 
 # Configure Gemini
-genai.configure(api_key=os.getenv("AIzaSyCetjcyIX_jJ86BXGYNLrgSC_qx2fxm9Eo"))
+genai.configure(api_key=os.getenv("AIzaSyD92s4KB-rfbTI76OnJv1aop7KQVA7u_vg"))
 
 # Embedding model
 embedding_model = HuggingFaceEmbeddings(
